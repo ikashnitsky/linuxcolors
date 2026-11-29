@@ -2,7 +2,7 @@
 
 `linux_colors()` returns `n` colours from a palette. How the colours are
 picked depends on the palette type (see
-[`linux_palettes_info()`](https://ikashnitsky.github.io/linuxcolors/reference/linux_palettes_info.md)):
+[`linux_palettes_info()`](https://ikashnitsky.phd/linuxcolors/reference/linux_palettes_info.md)):
 
 ## Usage
 
@@ -19,7 +19,7 @@ linux_palette(palette = "main", reverse = FALSE)
 - palette:
 
   Name of a palette in
-  [linuxcolors_palettes](https://ikashnitsky.github.io/linuxcolors/reference/linuxcolors_palettes.md).
+  [linuxcolors_palettes](https://ikashnitsky.phd/linuxcolors/reference/linuxcolors_palettes.md).
 
 - n:
 
@@ -53,8 +53,8 @@ takes `n` and returns `n` colours (the form expected by e.g.
 
 ## See also
 
-[`show_linux_palettes()`](https://ikashnitsky.github.io/linuxcolors/reference/show_linux_palettes.md),
-[`scale_colour_linux()`](https://ikashnitsky.github.io/linuxcolors/reference/scale_colour_linux.md)
+[`show_linux_palettes()`](https://ikashnitsky.phd/linuxcolors/reference/show_linux_palettes.md),
+[`scale_colour_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
 
 ## Examples
 

@@ -2,7 +2,7 @@
 
 A named vector with the primary (and some secondary) identity colours of
 popular Linux distributions. These are the raw ingredients of
-[linuxcolors_palettes](https://ikashnitsky.github.io/linuxcolors/reference/linuxcolors_palettes.md).
+[linuxcolors_palettes](https://ikashnitsky.phd/linuxcolors/reference/linuxcolors_palettes.md).
 Use them when you need a *specific* distro's colour, e.g. to colour a
 chart about the distros themselves.
 
@@ -23,7 +23,7 @@ approximate; they are not endorsed by the respective projects.
 
 ## See also
 
-[linuxcolors_palettes](https://ikashnitsky.github.io/linuxcolors/reference/linuxcolors_palettes.md)
+[linuxcolors_palettes](https://ikashnitsky.phd/linuxcolors/reference/linuxcolors_palettes.md)
 for palettes designed for data visualisation.
 
 ## Examples

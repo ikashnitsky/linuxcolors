@@ -96,7 +96,7 @@ red), `pop` (Pop!\_OS teal ↔︎ amber), and `ubuntu_mint` (Ubuntu aubergine
 In the continuous palettes, brand colours are *anchors*: they set the
 hue and chroma, and the lightness is recomputed to obey the rules above.
 The generating script is
-[`data-raw/palettes.R`](https://ikashnitsky.github.io/linuxcolors/data-raw/palettes.R).
+[`data-raw/palettes.R`](https://ikashnitsky.phd/linuxcolors/data-raw/palettes.R).
 The raw brand colours are available in `linux_distro_colors`.
 
 ### How they look with colour-vision deficiency and in greyscale
@@ -135,7 +135,7 @@ par(op)
 
 ## Usage
 
-[`linux_colors()`](https://ikashnitsky.github.io/linuxcolors/reference/linux_colors.md)
+[`linux_colors()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
 extracts colours. Qualitative palettes return their first `n` colours;
 sequential and diverging palettes are sampled evenly:
 
@@ -157,11 +157,11 @@ linux_colors("ubuntu", 5)
 [1] "#37062C" "#7C236E" "#D8464B" "#FE9D22" "#FEF0CD"
 ```
 
-[`scale_colour_linux()`](https://ikashnitsky.github.io/linuxcolors/reference/scale_colour_linux.md)
+[`scale_colour_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
 /
-[`scale_color_linux()`](https://ikashnitsky.github.io/linuxcolors/reference/scale_colour_linux.md)
+[`scale_color_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
 and
-[`scale_fill_linux()`](https://ikashnitsky.github.io/linuxcolors/reference/scale_colour_linux.md)
+[`scale_fill_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
 plug into ggplot2. The scale type follows the palette type: qualitative
 palettes give discrete scales, and sequential and diverging palettes
 give continuous ones.

@@ -1,7 +1,7 @@
 # ggplot2 colour and fill scales from linuxcolors palettes
 
 Apply a
-[linuxcolors_palettes](https://ikashnitsky.github.io/linuxcolors/reference/linuxcolors_palettes.md)
+[linuxcolors_palettes](https://ikashnitsky.phd/linuxcolors/reference/linuxcolors_palettes.md)
 palette to the `colour` or `fill` aesthetic. The scale type follows the
 palette type: qualitative palettes give discrete scales; sequential and
 diverging palettes give continuous scales by default and can also be
@@ -43,9 +43,9 @@ scale_fill_linux(
 - palette:
 
   Name of a palette in
-  [linuxcolors_palettes](https://ikashnitsky.github.io/linuxcolors/reference/linuxcolors_palettes.md);
+  [linuxcolors_palettes](https://ikashnitsky.phd/linuxcolors/reference/linuxcolors_palettes.md);
   see
-  [`linux_palettes_info()`](https://ikashnitsky.github.io/linuxcolors/reference/linux_palettes_info.md).
+  [`linux_palettes_info()`](https://ikashnitsky.phd/linuxcolors/reference/linux_palettes_info.md).
 
 - discrete:
 
@@ -84,7 +84,7 @@ A ggplot2 scale.
 
 ## See also
 
-[`linux_colors()`](https://ikashnitsky.github.io/linuxcolors/reference/linux_colors.md)
+[`linux_colors()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
 to get the colours themselves.
 
 ## Examples

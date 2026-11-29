@@ -1,7 +1,7 @@
 # Colour palettes inspired by Linux distributions
 
 Palettes built from the identity colours of Linux distributions (see
-[linux_distro_colors](https://ikashnitsky.github.io/linuxcolors/reference/linux_distro_colors.md))
+[linux_distro_colors](https://ikashnitsky.phd/linuxcolors/reference/linux_distro_colors.md))
 and designed to follow the best practices of scientific colour use
 (Crameri, Shephard & Heron 2020): perceptually ordered and uniform,
 readable in greyscale, and friendly to people with colour-vision
@@ -16,7 +16,7 @@ linuxcolors_palettes
 ## Format
 
 A named list of character vectors of hex colours. Use
-[`linux_palettes_info()`](https://ikashnitsky.github.io/linuxcolors/reference/linux_palettes_info.md)
+[`linux_palettes_info()`](https://ikashnitsky.phd/linuxcolors/reference/linux_palettes_info.md)
 to see the type of each palette.
 
 ## Details
@@ -26,7 +26,7 @@ to see the type of each palette.
 - `main` (8 colours) – the default. Pop!\_OS, MX Linux, CachyOS, Debian,
   Arch Linux, EndeavourOS, Void Linux and Ubuntu, chosen among the brand
   colours of
-  [linux_distro_colors](https://ikashnitsky.github.io/linuxcolors/reference/linux_distro_colors.md)
+  [linux_distro_colors](https://ikashnitsky.phd/linuxcolors/reference/linux_distro_colors.md)
   to maximise the worst-case CIEDE2000 distance under normal vision,
   deuteranopia, protanopia and tritanopia (minimum 13.3; for comparison,
   the 8 Okabe-Ito colours without black reach 6.4). Colours are ordered
@@ -67,11 +67,11 @@ in science communication. *Nature Communications*, 11, 5444.
 
 ## See also
 
-[`linux_colors()`](https://ikashnitsky.github.io/linuxcolors/reference/linux_colors.md)
+[`linux_colors()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
 to extract colours,
-[`scale_colour_linux()`](https://ikashnitsky.github.io/linuxcolors/reference/scale_colour_linux.md)
+[`scale_colour_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
 for ggplot2 scales,
-[`show_linux_palettes()`](https://ikashnitsky.github.io/linuxcolors/reference/show_linux_palettes.md)
+[`show_linux_palettes()`](https://ikashnitsky.phd/linuxcolors/reference/show_linux_palettes.md)
 to preview the palettes.
 
 ## Examples

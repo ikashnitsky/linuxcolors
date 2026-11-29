@@ -3,4 +3,4 @@
 ### All vignettes
 
 - [Using
-  linuxcolors](https://ikashnitsky.github.io/linuxcolors/articles/linuxcolors.md):
+  linuxcolors](https://ikashnitsky.phd/linuxcolors/articles/linuxcolors.md):
