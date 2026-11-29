@@ -1,8 +1,8 @@
 
 
-# **linuxcolors: color palettes from the identity colors of the most popular Linux distros** <a href='https://github.com/ikashnitsky/linuxcolors'><img src='inst/logo/logo-linuxcolors-small.png' align="right" width="20%" min-width="200px"/></a>
+# **linuxcolors: color palettes from the identity colors of the most popular Linux distros** <a href='https://github.com/ikashnitsky/linuxcolors'><img src='man/figures/logo.png' align="right" width="20%" min-width="200px"/></a>
 
-![](inst/logo/logo-card.png)
+![](man/figures/logo-card.png)
 
 `linuxcolors` turns the brand colours of Linux distributions (Ubuntu
 orange, Arch blue, Fedora blue, Debian red, Linux Mint green, …) into
@@ -66,7 +66,7 @@ linux_palettes_info()
 show_linux_palettes()
 ```
 
-![](README_files/figure-commonmark/palettes-1.png)
+![](man/figures/README-palettes-1.png)
 
 **Qualitative** (for categories):
 
@@ -121,7 +121,7 @@ for (s in names(sims)) {
 }
 ```
 
-![](README_files/figure-commonmark/cvd-1.png)
+![](man/figures/README-cvd-1.png)
 
 ``` r
 par(op)
@@ -159,7 +159,7 @@ ggplot(penguins, aes(flipper_len, body_mass, colour = species)) +
   scale_colour_linux()
 ```
 
-![](README_files/figure-commonmark/usage-discrete-1.png)
+![](man/figures/README-usage-discrete-1.png)
 
 ``` r
 # Sequential: a continuous quantity
@@ -169,17 +169,30 @@ ggplot(faithfuld, aes(waiting, eruptions, fill = density)) +
   coord_cartesian(expand = FALSE)
 ```
 
-![](README_files/figure-commonmark/usage-sequential-1.png)
+![](man/figures/README-usage-sequential-1.png)
 
 ``` r
 # Diverging: deviations from a meaningful reference, centred with `midpoint`
-ggplot(swiss, aes(Agriculture, Fertility, colour = Fertility - median(Fertility))) +
-  geom_point(size = 3) +
-  scale_colour_linux("fedora_redhat", midpoint = 0, name = "Fertility\nvs median") +
-  theme(panel.background = element_rect(fill = "grey90", colour = NA))
+states <- map_data("state")
+us_frost <- data.frame(
+  region = tolower(rownames(state.x77)),
+  frost_diff = state.x77[, "Frost"] - mean(state.x77[, "Frost"])
+)
+
+ggplot(us_frost, aes(map_id = region, fill = frost_diff)) +
+  geom_map(map = states, colour = "grey40", linewidth = 0.2) +
+  expand_limits(x = states$long, y = states$lat) +
+  coord_quickmap() +
+  scale_fill_linux(
+    "fedora_redhat",
+    midpoint = 0,
+    reverse = TRUE,
+    name = "Frost days\nvs US mean"
+  ) +
+  theme_void(base_size = 13)
 ```
 
-![](README_files/figure-commonmark/usage-diverging-1.png)
+![](man/figures/README-usage-diverging-1.png)
 
 ``` r
 # Sequential palette for an ordered factor
@@ -188,7 +201,7 @@ ggplot(diamonds, aes(cut, fill = clarity)) +
   scale_fill_linux("ubuntu", discrete = TRUE)
 ```
 
-![](README_files/figure-commonmark/usage-ordered-1.png)
+![](man/figures/README-usage-ordered-1.png)
 
 ## License
 

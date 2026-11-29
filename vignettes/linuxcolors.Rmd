@@ -1,0 +1,186 @@
+---
+title: "Using linuxcolors"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Using linuxcolors}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>",
+  fig.width = 7,
+  fig.height = 4.2,
+  dpi = 150
+)
+```
+
+`linuxcolors` turns the brand colours of popular Linux distributions (Ubuntu orange, Arch blue, Fedora blue, Debian red, Linux Mint green, and more) into palettes for data visualisation. Rather than treating brand colours as an arbitrary grab-bag, the palettes are constructed to follow scientific colour map best practices (Crameri, Shephard & Heron 2020):
+
+- **Perceptually ordered**: lightness ($L^*$) increases linearly and monotonically in sequential palettes, and is mirrored around a light, neutral centre in diverging palettes.
+- **Perceptually uniform**: continuous palettes are interpolated in the OKLab colour space so equal data steps correspond to equal perceptual steps.
+- **Colour-vision-deficiency (CVD) friendly**: qualitative palettes are selected to maximise worst-case CIEDE2000 distance across normal vision, deuteranopia, protanopia, and tritanopia.
+- **Readable in greyscale**: linear lightness ensures sequential and diverging order survives black-and-white printing.
+
+```{r setup}
+library(linuxcolors)
+library(ggplot2)
+
+theme_set(theme_minimal(base_size = 12))
+```
+
+## Discovering available palettes
+
+Use `linux_palettes_info()` to inspect all palettes, their type (`"qualitative"`, `"sequential"`, or `"diverging"`), stored colour count, and description:
+
+```{r info}
+linux_palettes_info()
+```
+
+You can preview all palettes at once, or filter by `type`, with `show_linux_palettes()`:
+
+```{r show-all, fig.height=4.8}
+show_linux_palettes()
+```
+
+## Extracting colours directly
+
+`linux_colors()` (also aliased as `linux_colours()`) returns a character vector of hex colours:
+
+- For **qualitative** palettes (`main`, `neon`), it returns the first `n` colours in their optimised order. Requesting more colours than the palette contains raises an error, because blending categorical colours destroys their distinctness.
+- For **sequential** and **diverging** palettes, it samples `n` colours evenly in OKLab space.
+
+```{r extract}
+# First 4 colours of the default qualitative palette
+linux_colors("main", 4)
+
+# 5 evenly spaced colours from a sequential palette
+linux_colors("ubuntu", 5)
+
+# Reversed diverging palette
+linux_colors("fedora_redhat", 7, reverse = TRUE)
+```
+
+If you need a palette *function* `f(n)` (for example, to pass to base R graphics or custom scale constructors), use `linux_palette()`:
+
+```{r palette-fn, fig.height=3.5}
+pal <- linux_palette("arch")
+barplot(1:6, col = pal(6), border = NA, main = "Arch sequential palette (n = 6)")
+```
+
+## Using palettes in ggplot2
+
+`scale_colour_linux()` (alias `scale_color_linux()`) and `scale_fill_linux()` automatically choose a discrete or continuous scale based on the palette type.
+
+### Qualitative scales
+
+The default palette `"main"` provides 8 maximally distinct colours:
+
+```{r ggplot-qualitative}
+ggplot(penguins, aes(flipper_len, body_mass, colour = species)) +
+  geom_point(size = 2.2, alpha = 0.85, na.rm = TRUE) +
+  scale_colour_linux() +
+  labs(
+    title = "Palmer Penguins by species",
+    x = "Flipper length (mm)",
+    y = "Body mass (g)",
+    colour = "Species"
+  )
+```
+
+For dark backgrounds, `"neon"` provides 5 bright colours ($L^* \ge 50$):
+
+```{r ggplot-neon}
+mpg5 <- subset(mpg, class %in% c("compact", "midsize", "pickup", "subcompact", "suv"))
+ggplot(mpg5, aes(displ, hwy, colour = class)) +
+  geom_point(size = 2, alpha = 0.9) +
+  scale_colour_linux("neon") +
+  theme_dark(base_size = 12) +
+  theme(
+    plot.background = element_rect(fill = "#1a1a2e", colour = NA),
+    panel.background = element_rect(fill = "#16213e", colour = NA),
+    text = element_text(colour = "grey90"),
+    axis.text = element_text(colour = "grey75"),
+    legend.background = element_rect(fill = "#1a1a2e", colour = NA)
+  ) +
+  labs(title = "Fuel economy by vehicle class (neon palette)")
+```
+
+### Sequential scales
+
+Sequential palettes (`"ubuntu"`, `"arch"`, `"mint"`, `"distrohop"`) map continuous quantities from dark to light:
+
+```{r ggplot-sequential}
+ggplot(faithfuld, aes(waiting, eruptions, fill = density)) +
+  geom_raster() +
+  scale_fill_linux("distrohop") +
+  coord_cartesian(expand = FALSE) +
+  labs(
+    title = "Old Faithful eruption density",
+    x = "Waiting time (min)",
+    y = "Eruption duration (min)",
+    fill = "Density"
+  )
+```
+
+They can also be used for ordered categorical variables by setting `discrete = TRUE`:
+
+```{r ggplot-ordered}
+ggplot(diamonds, aes(cut, fill = clarity)) +
+  geom_bar(position = "fill") +
+  scale_fill_linux("ubuntu", discrete = TRUE) +
+  labs(
+    title = "Diamond clarity across cut quality",
+    x = "Cut",
+    y = "Proportion",
+    fill = "Clarity"
+  )
+```
+
+### Diverging scales
+
+Diverging palettes (`"fedora_redhat"`, `"pop"`, `"ubuntu_mint"`) have a light neutral centre and mirrored lightness on both arms. Set `midpoint` so the centre aligns with a meaningful reference value, such as `0`:
+
+```{r ggplot-diverging, fig.height=4.5}
+states <- map_data("state")
+us_frost <- data.frame(
+  region = tolower(rownames(state.x77)),
+  frost_diff = state.x77[, "Frost"] - mean(state.x77[, "Frost"])
+)
+
+ggplot(us_frost, aes(map_id = region, fill = frost_diff)) +
+  geom_map(map = states, colour = "grey40", linewidth = 0.2) +
+  expand_limits(x = states$long, y = states$lat) +
+  coord_quickmap() +
+  scale_fill_linux(
+    "fedora_redhat",
+    midpoint = 0,
+    reverse = TRUE,
+    name = "Frost days\nvs US mean"
+  ) +
+  theme_void(base_size = 12) +
+  labs(title = "Mean annual frost days relative to the US average")
+```
+
+## Raw distribution brand colours
+
+When you are plotting data *about* Linux distributions themselves and want each distribution's exact identity colour, use the named vector `linux_distro_colors` directly with `scale_colour_manual()` or `scale_fill_manual()`:
+
+```{r distro-colors, fig.height=3.6}
+distros <- c("Ubuntu", "Arch Linux", "Fedora", "Debian", "Linux Mint", "Pop!_OS")
+df <- data.frame(
+  distro = factor(distros, levels = rev(distros)),
+  hex = unname(linux_distro_colors[distros])
+)
+
+ggplot(df, aes(x = 1, y = distro, fill = distro)) +
+  geom_col(width = 0.65, show.legend = FALSE) +
+  geom_text(aes(label = hex), hjust = -0.15, size = 3.6) +
+  scale_fill_manual(values = linux_distro_colors) +
+  scale_x_continuous(limits = c(0, 1.35), expand = c(0, 0)) +
+  theme_void(base_size = 12) +
+  theme(axis.text.y = element_text(hjust = 1, margin = margin(r = 6))) +
+  labs(title = "Selected Linux distribution brand colours")
+```
