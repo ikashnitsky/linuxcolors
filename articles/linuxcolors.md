@@ -30,7 +30,7 @@ theme_set(theme_minimal(base_size = 12))
 ## Discovering available palettes
 
 Use
-[`linux_palettes_info()`](http://ikashnitsky.phd/linuxcolors/reference/linux_palettes_info.md)
+[`linux_palettes_info()`](https://ikashnitsky.phd/linuxcolors/reference/linux_palettes_info.md)
 to inspect all palettes, their type (`"qualitative"`, `"sequential"`, or
 `"diverging"`), stored colour count, and description:
 
@@ -60,7 +60,7 @@ linux_palettes_info()
 ```
 
 You can preview all palettes at once, or filter by `type`, with
-[`show_linux_palettes()`](http://ikashnitsky.phd/linuxcolors/reference/show_linux_palettes.md):
+[`show_linux_palettes()`](https://ikashnitsky.phd/linuxcolors/reference/show_linux_palettes.md):
 
 ``` r
 
@@ -71,9 +71,9 @@ show_linux_palettes()
 
 ## Extracting colours directly
 
-[`linux_colors()`](http://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
+[`linux_colors()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
 (also aliased as
-[`linux_colours()`](http://ikashnitsky.phd/linuxcolors/reference/linux_colors.md))
+[`linux_colours()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md))
 returns a character vector of hex colours:
 
 - For **qualitative** palettes (`main`, `neon`), it returns the first
@@ -100,7 +100,7 @@ linux_colors("fedora_redhat", 7, reverse = TRUE)
 
 If you need a palette *function* `f(n)` (for example, to pass to base R
 graphics or custom scale constructors), use
-[`linux_palette()`](http://ikashnitsky.phd/linuxcolors/reference/linux_colors.md):
+[`linux_palette()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md):
 
 ``` r
 
@@ -112,11 +112,11 @@ barplot(1:6, col = pal(6), border = NA, main = "Arch sequential palette (n = 6)"
 
 ## Using palettes in ggplot2
 
-[`scale_colour_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
+[`scale_colour_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
 (alias
-[`scale_color_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md))
+[`scale_color_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md))
 and
-[`scale_fill_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
+[`scale_fill_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
 automatically choose a discrete or continuous scale based on the palette
 type.
 

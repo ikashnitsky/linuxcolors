@@ -25,21 +25,21 @@ The palettes were rebuilt following Crameri, Shephard & Heron (2020),
 ### Functions
 
 - New
-  [`linux_colors()`](http://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
+  [`linux_colors()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
   /
-  [`linux_colours()`](http://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
+  [`linux_colours()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
   extract `n` colours. Qualitative palettes are never interpolated;
   requesting more colours than they have is an error. Sequential and
   diverging palettes are interpolated in OKLab, not sRGB.
 - New
-  [`linux_palettes_info()`](http://ikashnitsky.phd/linuxcolors/reference/linux_palettes_info.md)
+  [`linux_palettes_info()`](https://ikashnitsky.phd/linuxcolors/reference/linux_palettes_info.md)
   and
-  [`show_linux_palettes()`](http://ikashnitsky.phd/linuxcolors/reference/show_linux_palettes.md).
-- [`scale_colour_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
+  [`show_linux_palettes()`](https://ikashnitsky.phd/linuxcolors/reference/show_linux_palettes.md).
+- [`scale_colour_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
   (alias
-  [`scale_color_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md))
+  [`scale_color_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md))
   and
-  [`scale_fill_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
+  [`scale_fill_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
   now pick discrete vs continuous from the palette type. They gain a
   `midpoint` argument to centre diverging palettes, and an `aesthetics`
   argument. They no longer use the deprecated `scale_name` argument of

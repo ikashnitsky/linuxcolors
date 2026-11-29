@@ -96,7 +96,7 @@ red), `pop` (Pop!\_OS teal ↔︎ amber), and `ubuntu_mint` (Ubuntu aubergine
 In the continuous palettes, brand colours are *anchors*: they set the
 hue and chroma, and the lightness is recomputed to obey the rules above.
 The generating script is
-[`data-raw/palettes.R`](http://ikashnitsky.phd/linuxcolors/data-raw/palettes.R).
+[`data-raw/palettes.R`](https://ikashnitsky.phd/linuxcolors/data-raw/palettes.R).
 The raw brand colours are available in `linux_distro_colors`.
 
 ### How they look with colour-vision deficiency and in greyscale
@@ -135,7 +135,7 @@ par(op)
 
 ## Usage
 
-[`linux_colors()`](http://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
+[`linux_colors()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
 extracts colours. Qualitative palettes return their first `n` colours;
 sequential and diverging palettes are sampled evenly:
 
@@ -157,11 +157,11 @@ linux_colors("ubuntu", 5)
 [1] "#37062C" "#7C236E" "#D8464B" "#FE9D22" "#FEF0CD"
 ```
 
-[`scale_colour_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
+[`scale_colour_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
 /
-[`scale_color_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
+[`scale_color_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
 and
-[`scale_fill_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
+[`scale_fill_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
 plug into ggplot2. The scale type follows the palette type: qualitative
 palettes give discrete scales, and sequential and diverging palettes
 give continuous ones.
@@ -243,28 +243,34 @@ practices (v0.1.0) was done with Claude Opus 5.5 via Claude Code.
 
 # Package index
 
-## All functions
+## Palettes and brand colours
 
-- [`linux_colors()`](http://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
-  [`linux_colours()`](http://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
-  [`linux_palette()`](http://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
-  : Extract colours from a linuxcolors palette
-- [`linux_distro_colors`](http://ikashnitsky.phd/linuxcolors/reference/linux_distro_colors.md)
-  : Brand colours of Linux distributions
-- [`linux_palettes_info()`](http://ikashnitsky.phd/linuxcolors/reference/linux_palettes_info.md)
-  : Overview of the linuxcolors palettes
-- [`linuxcolors_palettes`](http://ikashnitsky.phd/linuxcolors/reference/linuxcolors_palettes.md)
+- [`linuxcolors_palettes`](https://ikashnitsky.phd/linuxcolors/reference/linuxcolors_palettes.md)
   : Colour palettes inspired by Linux distributions
-- [`scale_colour_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
-  [`scale_color_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
-  [`scale_fill_linux()`](http://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
-  : ggplot2 colour and fill scales from linuxcolors palettes
-- [`show_linux_palettes()`](http://ikashnitsky.phd/linuxcolors/reference/show_linux_palettes.md)
+- [`linux_distro_colors`](https://ikashnitsky.phd/linuxcolors/reference/linux_distro_colors.md)
+  : Brand colours of Linux distributions
+- [`linux_palettes_info()`](https://ikashnitsky.phd/linuxcolors/reference/linux_palettes_info.md)
+  : Overview of the linuxcolors palettes
+- [`show_linux_palettes()`](https://ikashnitsky.phd/linuxcolors/reference/show_linux_palettes.md)
   : Preview linuxcolors palettes
+
+## Extracting colours
+
+- [`linux_colors()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
+  [`linux_colours()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
+  [`linux_palette()`](https://ikashnitsky.phd/linuxcolors/reference/linux_colors.md)
+  : Extract colours from a linuxcolors palette
+
+## ggplot2 scales
+
+- [`scale_colour_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
+  [`scale_color_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
+  [`scale_fill_linux()`](https://ikashnitsky.phd/linuxcolors/reference/scale_colour_linux.md)
+  : ggplot2 colour and fill scales from linuxcolors palettes
 
 # Articles
 
 ### All vignettes
 
 - [Using
-  linuxcolors](http://ikashnitsky.phd/linuxcolors/articles/linuxcolors.md):
+  linuxcolors](https://ikashnitsky.phd/linuxcolors/articles/linuxcolors.md):
