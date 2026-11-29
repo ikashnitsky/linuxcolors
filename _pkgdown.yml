@@ -1,22 +1,4 @@
-url: https://ikashnitsky.github.io/linuxcolors/
-
+url: http://ikashnitsky.phd/linuxcolors/
 template:
   bootstrap: 5
 
-figures:
-  dev: grDevices::png
-
-reference:
-  - title: Palettes and brand colours
-    contents:
-      - linuxcolors_palettes
-      - linux_distro_colors
-      - linux_palettes_info
-      - show_linux_palettes
-  - title: Extracting colours
-    contents:
-      - linux_colors
-      - linux_palette
-  - title: ggplot2 scales
-    contents:
-      - scale_colour_linux

@@ -11,6 +11,9 @@
       "git archive *": "allow",
       "tar *": "allow",
       "ls *": "allow"
+    },
+    "executeCode": {
+      "*": "allow"
     }
   }
 }

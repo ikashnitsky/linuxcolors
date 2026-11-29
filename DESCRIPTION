@@ -12,8 +12,7 @@ Description: Colour palettes built from the brand colours of popular Linux
     are perceptually uniform and readable in greyscale. Includes 'ggplot2'
     scales and helpers to extract and preview colours.
 License: MIT + file LICENSE
-URL: https://ikashnitsky.github.io/linuxcolors/,
-    https://github.com/ikashnitsky/linuxcolors
+URL: https://ikashnitsky.github.io/linuxcolors/, https://github.com/ikashnitsky/linuxcolors, http://ikashnitsky.phd/linuxcolors/
 BugReports: https://github.com/ikashnitsky/linuxcolors/issues
 Depends: 
     R (>= 4.1.0)
