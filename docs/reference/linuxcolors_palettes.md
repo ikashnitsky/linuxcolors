@@ -33,7 +33,8 @@ to see the type of each palette.
   so that the first *k* are as distinct as possible for every *k*.
 
 - `neon` (5 colours) – bright colours (CIE L\* \>= 50) for dark
-  backgrounds.
+  backgrounds: Ubuntu, KDE Neon, Ubuntu light aubergine, CachyOS and
+  Linux Mint.
 
 ### Sequential (dark to light; CIE L\* linear from 10 to 95)
 

@@ -18,6 +18,9 @@ test_that("qualitative palettes stay distinct under colour-vision deficiency", {
     for (k in 2:length(cols)) {
       expect_gt(worst_case_de(cols[seq_len(k)]), 11)
     }
+    x <- farver::decode_colour(cols)
+    d_norm <- farver::compare_colour(x, x, "rgb", method = "cie2000")
+    expect_gt(min(d_norm[upper.tri(d_norm)]), 20)
   }
   expect_gt(worst_case_de(unname(linuxcolors_palettes$main)), 13)
 })

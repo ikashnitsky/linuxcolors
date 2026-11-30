@@ -6,22 +6,25 @@
 \alias{linuxcolors-package}
 \title{linuxcolors: Colour Palettes from the Identity Colours of Linux Distributions}
 \description{
+\if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
+
 Colour palettes built from the brand colours of popular Linux distributions (Ubuntu, Arch Linux, Fedora, Debian, Linux Mint, and more), designed following best practices for scientific colour use (Crameri, Shephard & Heron 2020 \doi{10.1038/s41467-020-19160-7}): qualitative palettes optimised for colour-vision deficiency, and sequential and diverging palettes with linear, monotonic lightness that are perceptually uniform and readable in greyscale. Includes 'ggplot2' scales and helpers to extract and preview colours.
 }
 \seealso{
 Useful links:
 \itemize{
+  \item \url{https://ikashnitsky.phd/linuxcolors/}
   \item \url{https://github.com/ikashnitsky/linuxcolors}
   \item Report bugs at \url{https://github.com/ikashnitsky/linuxcolors/issues}
 }
 
 }
 \author{
-\strong{Maintainer}: Ilya Kashnitsky \email{your.email@example.com}
+\strong{Maintainer}: Ilya Kashnitsky \email{ilya.kashnitsky@gmail.com}
 
 Authors:
 \itemize{
-  \item Ilya Kashnitsky \email{your.email@example.com}
+  \item Ilya Kashnitsky \email{ilya.kashnitsky@gmail.com}
 }
 
 }

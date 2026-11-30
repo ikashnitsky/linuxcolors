@@ -54,14 +54,20 @@ cat("main:", paste(main_order, collapse = ", "), "\n")
 cat("  prefix worst-case dE:",
     round(sapply(2:8, function(k) worst(main_order[1:k])), 1), "\n")
 
-# neon: 5 bright colours (CIE L* >= 50) for dark backgrounds. Several sets tie
-# at the optimum; the one with the widest hue range was preferred.
+# neon: 5 bright colours (CIE L* >= 50) for dark backgrounds, spanning five
+# distinct hue families (orange, plasma blue, light aubergine, cyan-teal, lime)
+# so that every pair stays well separated in normal vision (min dE >= 30) as
+# well as under CVD (min dE >= 11.4).
 lstar <- decode_colour(pool, to = "lab")[, "l"]
 bright <- names(pool)[lstar >= 50]
-neon <- c("Ubuntu", "NixOS", "CachyOS", "Linux Mint", "Fedora blue")
+neon <- c(
+  "Ubuntu", "KDE Neon", "Ubuntu light aubergine", "CachyOS", "Linux Mint"
+)
 cat("neon optimum:", round(best_subset(5, bright)$worst, 1),
     "| chosen set:", round(worst(neon), 1), "\n")
 cat("neon:", paste(best_order(neon), collapse = ", "), "\n")
+cat("  prefix worst-case dE:",
+    round(sapply(2:5, function(k) worst(best_order(neon)[1:k])), 1), "\n")
 
 # Reference: Okabe-Ito without black
 oi <- unname(grDevices::palette.colors(9, "Okabe-Ito")[-1])

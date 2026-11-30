@@ -42,7 +42,7 @@ show_linux_palettes()
 **Qualitative** (for categories):
 
 - `main` is the default. It has 8 colours (Pop!\_OS, MX Linux, CachyOS, Debian, Arch Linux, EndeavourOS, Void Linux, Ubuntu), selected among the brand colours in `linux_distro_colors` to maximise the *worst-case* CIEDE2000 distance across normal vision and the three dichromacies. The minimum ΔE is 13.3; the 8 Okabe–Ito colours (without black) reach 6.4. The order is optimised too, so the first *k* colours are as distinct as possible for any *k*. Need more than 8 categories? Colour alone won't keep them apart; facet, label directly, or lump rare groups.
-- `neon` has 5 bright colours (L\* ≥ 50) for dark backgrounds.
+- `neon` has 5 bright colours (L\* ≥ 50) for dark backgrounds (Ubuntu, KDE Neon, Ubuntu light aubergine, CachyOS, Linux Mint), spanning five distinct hue families.
 
 **Sequential** (dark → light): `ubuntu` (aubergine → orange → cream), `arch` (navy → Arch blue → ice), `mint` (pine → Mint green → pale lime), and the multi-hue `distrohop` (navy → teal → green → amber, in the spirit of *batlow* and *viridis*).
 

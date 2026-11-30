@@ -90,7 +90,7 @@ ggplot(penguins, aes(flipper_len, body_mass, colour = species)) +
   )
 ```
 
-For dark backgrounds, `"neon"` provides 5 bright colours ($L^* \ge 50$):
+For dark backgrounds, `"neon"` provides 5 bright colours ($L^* \ge 50$: Ubuntu, KDE Neon, Ubuntu light aubergine, CachyOS, and Linux Mint):
 
 ```{r ggplot-neon}
 mpg5 <- subset(mpg, class %in% c("compact", "midsize", "pickup", "subcompact", "suv"))

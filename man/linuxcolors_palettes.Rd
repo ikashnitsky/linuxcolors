@@ -27,7 +27,8 @@ distance under normal vision, deuteranopia, protanopia and tritanopia
 (minimum 13.3; for comparison, the 8 Okabe-Ito colours without black
 reach 6.4). Colours are
 ordered so that the first \emph{k} are as distinct as possible for every \emph{k}.
-\item \code{neon} (5 colours) -- bright colours (CIE L* >= 50) for dark backgrounds.
+\item \code{neon} (5 colours) -- bright colours (CIE L* >= 50) for dark backgrounds:
+Ubuntu, KDE Neon, Ubuntu light aubergine, CachyOS and Linux Mint.
 }
 }
 

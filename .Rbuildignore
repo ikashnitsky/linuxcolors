@@ -13,3 +13,6 @@
 ^docs$
 ^pkgdown$
 ^\.github$
+^\.posit/assistant$
+^doc$
+^Meta$

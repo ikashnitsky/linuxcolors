@@ -14,14 +14,16 @@ scales and helpers to extract and preview colours.
 
 Useful links:
 
+- <https://ikashnitsky.phd/linuxcolors/>
+
 - <https://github.com/ikashnitsky/linuxcolors>
 
 - Report bugs at <https://github.com/ikashnitsky/linuxcolors/issues>
 
 ## Author
 
-**Maintainer**: Ilya Kashnitsky <your.email@example.com>
+**Maintainer**: Ilya Kashnitsky <ilya.kashnitsky@gmail.com>
 
 Authors:
 
-- Ilya Kashnitsky <your.email@example.com>
+- Ilya Kashnitsky <ilya.kashnitsky@gmail.com>

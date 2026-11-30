@@ -86,7 +86,7 @@
 <h2 id="palettes">Palettes<a class="anchor" aria-label="anchor" href="#palettes"></a>
 </h2>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://ikashnitsky.github.io/linuxcolors/" class="external-link">linuxcolors</a></span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://ikashnitsky.phd/linuxcolors/">linuxcolors</a></span><span class="op">)</span></span>
 <span><span class="fu"><a href="reference/linux_palettes_info.html">linux_palettes_info</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <div class="sourceCode" id="cb3"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a>        palette        type  n</span>
 <span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a><span class="dv">1</span>          main qualitative  <span class="dv">8</span></span>
@@ -116,7 +116,7 @@
 <li>
 <code>main</code> is the default. It has 8 colours (Pop!_OS, MX Linux, CachyOS, Debian, Arch Linux, EndeavourOS, Void Linux, Ubuntu), selected among the brand colours in <code>linux_distro_colors</code> to maximise the <em>worst-case</em> CIEDE2000 distance across normal vision and the three dichromacies. The minimum ΔE is 13.3; the 8 Okabe–Ito colours (without black) reach 6.4. The order is optimised too, so the first <em>k</em> colours are as distinct as possible for any <em>k</em>. Need more than 8 categories? Colour alone won’t keep them apart; facet, label directly, or lump rare groups.</li>
 <li>
-<code>neon</code> has 5 bright colours (L* ≥ 50) for dark backgrounds.</li>
+<code>neon</code> has 5 bright colours (L* ≥ 50) for dark backgrounds (Ubuntu, KDE Neon, Ubuntu light aubergine, CachyOS, Linux Mint), spanning five distinct hue families.</li>
 </ul>
 <p><strong>Sequential</strong> (dark → light): <code>ubuntu</code> (aubergine → orange → cream), <code>arch</code> (navy → Arch blue → ice), <code>mint</code> (pine → Mint green → pale lime), and the multi-hue <code>distrohop</code> (navy → teal → green → amber, in the spirit of <em>batlow</em> and <em>viridis</em>).</p>
 <p><strong>Diverging</strong> (light centre): <code>fedora_redhat</code> (Fedora blue ↔︎ Red Hat red), <code>pop</code> (Pop!_OS teal ↔︎ amber), and <code>ubuntu_mint</code> (Ubuntu aubergine ↔︎ Linux Mint green).</p>
