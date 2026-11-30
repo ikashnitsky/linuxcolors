@@ -140,7 +140,8 @@ ggplot(penguins, aes(flipper_len, body_mass, colour = species)) +
 ![](linuxcolors_files/figure-html/ggplot-qualitative-1.png)
 
 For dark backgrounds, `"neon"` provides 5 bright colours
-($`L^* \ge 50`$):
+($`L^* \ge 50`$: Ubuntu, KDE Neon, Ubuntu light aubergine, CachyOS, and
+Linux Mint):
 
 ``` r
 

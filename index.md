@@ -82,7 +82,9 @@ show_linux_palettes()
   are as distinct as possible for any *k*. Need more than 8 categories?
   Colour alone won’t keep them apart; facet, label directly, or lump
   rare groups.
-- `neon` has 5 bright colours (L\* ≥ 50) for dark backgrounds.
+- `neon` has 5 bright colours (L\* ≥ 50) for dark backgrounds (Ubuntu,
+  KDE Neon, Ubuntu light aubergine, CachyOS, Linux Mint), spanning five
+  distinct hue families.
 
 **Sequential** (dark → light): `ubuntu` (aubergine → orange → cream),
 `arch` (navy → Arch blue → ice), `mint` (pine → Mint green → pale lime),
